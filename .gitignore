@@ -1,0 +1,10 @@
+# Installed dependencies
+node_modules/
+
+# macOS metadata
+.DS_Store
+
+# Local configuration
+.env
+.env.*
+!.env.example
